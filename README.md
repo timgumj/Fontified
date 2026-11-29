@@ -1,34 +1,41 @@
-=== Fontified - Divi Font Toolkit ===
-Contributors: juliustimgum
-Tags: WordPress, Plugins, Divi, Typography, Fonts
-Requires at least: 6.0
-Tested up to: 6.6.2
-Requires PHP: 7.4
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Plugin URI: https://zorawebdesign.com/fontified-plugin/
-Author URI: https://zorawebdesign.com
+# Fontified — Divi Font Toolkit
 
-== Description ==
-Fontified gives Divi teams a floating typography command center: upload self-hosted fonts, preview them live against real content, shortlist favorites, and sync them to the builder instantly.
+A typography toolkit for WordPress and Divi. Preview fonts against real page content, manage self-hosted font files, and turn a shortlist into usable CSS.
 
-It bundles a deep Google Fonts catalog, copy-ready CSS helpers, and Divi-aware syncing so your custom font stack stays consistent across the front end and the builder UI.
+Built by [Julius Timgum · ZORA Web Design](https://www.zorawebdesign.com/).
 
-👉 **Download the plugin directly here:** [https://zorawebdesign.com/fontified-plugin/](https://zorawebdesign.com/fontified-plugin/)
+## What it does
 
-== Installation ==
+- **Preview in context:** explore typography on the page you are designing.
+- **Bring your own fonts:** upload TTF, OTF, WOFF and WOFF2 files.
+- **Compare and shortlist:** keep font choices together while refining a design.
+- **Copy CSS:** take selected settings into your stylesheet.
+- **Work with Divi:** use builder synchronisation and scanning tools.
+- **Explore Google Fonts:** browse the catalogue alongside self-hosted options.
 
-1. In your WordPress dashboard, go to **Plugins → Add New** and upload the Fontified ZIP file.
-2. Click the **Install Now** button and wait for WordPress to complete the upload.
-3. When the success message appears, choose **Activate** to enable the plugin.
-4. Open the **Fontified** admin menu to upload fonts or launch the floating tester anywhere you can edit content.
+## Installation
 
-== Changelog ==
+1. Download the plugin package from the repository.
+2. Keep the `fontified.php` entry file and its supporting assets together.
+3. Install the plugin folder in WordPress under `wp-content/plugins/`.
+4. Activate **Fontified** in **Plugins**.
 
-= 1.0.0 =
-Released: 2025-10-13
+The WordPress plugin header and [readme.txt](readme.txt) contain the declared requirements and release details. Test compatibility on a staging site before installing on a client website.
 
-- Initial release featuring the floating Font Previewer across the admin and frontend.
-- Added custom font uploader with Divi registration for TTF, OTF, WOFF, and WOFF2 files.
-- Bundled Google Fonts catalog browser, comparison board, shortlist tools, and copy-ready CSS export.
-- Introduced Divi builder sync actions including Deep Scan and one-click import of builder fonts.
+## Project structure
+
+- `fontified.php` — plugin entry point.
+- `readme.txt` — WordPress plugin metadata, installation notes and changelog.
+- Supporting assets and included components — runtime code and interface resources.
+
+## Fonts and privacy
+
+Use fonts you have permission to distribute and load. Self-hosting a font and loading a remote font have different privacy implications; review the actual configuration of the website where the plugin is used.
+
+## License
+
+GPL-2.0-or-later. Included third-party components retain their own notices and licence terms.
+
+## Feedback
+
+For a reproducible bug, open an issue with the WordPress, PHP and Divi versions, the steps to reproduce it, and a screenshot where useful. Do not include credentials, private client information or licence keys.
